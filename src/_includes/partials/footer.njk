@@ -1,0 +1,23 @@
+<footer class="site-footer" id="contact" role="contentinfo">
+  <hr class="site-footer__divider">
+
+  <div class="footer-content">
+    <div class="footer-brand">
+      <p class="footer-brand__name">{{ site.name }}</p>
+      <p class="footer-brand__tagline">{{ site.tagline }}</p>
+    </div>
+
+    <div class="footer-contact">
+      <a href="tel:{{ site.contact.phoneTel }}" class="footer-contact__item">
+        <span class="icon icon--sm">{% include "icons/phone.svg" %}</span>
+        {{ site.contact.phone }}
+      </a>
+      <a href="mailto:{{ site.contact.email }}" class="footer-contact__item">
+        <span class="icon icon--sm">{% include "icons/mail.svg" %}</span>
+        {{ site.contact.email }}
+      </a>
+    </div>
+  </div>
+
+  <p class="site-footer__copy">&copy; 2026 {{ site.name }}. All rights reserved.</p>
+</footer>

@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "activity",
+    "title": "Sports Injury Rehabilitation",
+    "description": "Expert treatment for athletic injuries, helping you return to peak performance safely and efficiently."
+  },
+  {
+    "icon": "brain",
+    "title": "Neurological Rehabilitation",
+    "description": "Specialised care for neurological conditions, restoring movement and independence through targeted therapy."
+  },
+  {
+    "icon": "wind",
+    "title": "Respiratory Rehabilitation",
+    "description": "Breathing exercises and chest physiotherapy to improve lung function and respiratory health."
+  },
+  {
+    "icon": "baby",
+    "title": "Paediatric Rehabilitation",
+    "description": "Gentle, age-appropriate therapy for children to support development and recovery from injuries or conditions."
+  },
+  {
+    "icon": "heart-pulse",
+    "title": "Geriatric Rehabilitation",
+    "description": "Compassionate care for elderly patients, improving mobility, balance, and quality of life in the comfort of home."
+  },
+  {
+    "icon": "shield-check",
+    "title": "Pain Management",
+    "description": "Evidence-based pain relief strategies combining manual therapy, exercise, and education for lasting results."
+  }
+]

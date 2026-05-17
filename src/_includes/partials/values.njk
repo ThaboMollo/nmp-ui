@@ -1,0 +1,19 @@
+<section class="values" id="about" aria-labelledby="values-title">
+  <div class="section-header">
+    <span class="eyebrow eyebrow--dark">Why Choose Us</span>
+    <h2 class="section-header__title" id="values-title">Professional Care. Personalised Recovery. Better Health at Home.</h2>
+    <p class="section-header__subtitle">We bring expert physiotherapy directly to your doorstep, combining clinical excellence with the comfort of home.</p>
+  </div>
+
+  <div class="pillars-row">
+    {% for value in site.values %}
+    <div class="pillar-card">
+      <div class="icon-box icon-box--lg">
+        <span class="icon icon--lg">{% include "icons/" + value.icon + ".svg" %}</span>
+      </div>
+      <h3 class="pillar-card__title">{{ value.title }}</h3>
+      <p class="pillar-card__desc">{{ value.description }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>

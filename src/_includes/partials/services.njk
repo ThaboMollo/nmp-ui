@@ -1,0 +1,19 @@
+<section class="services" id="services" aria-labelledby="services-title">
+  <div class="section-header">
+    <span class="eyebrow eyebrow--light">Our Services</span>
+    <h2 class="section-header__title" id="services-title">Comprehensive Rehabilitation & Care</h2>
+    <p class="section-header__subtitle">From sports injuries to paediatric care, we offer personalised treatment plans tailored to your unique needs.</p>
+  </div>
+
+  <div class="services-grid">
+    {% for service in services %}
+    <article class="service-card">
+      <div class="icon-box icon-box--sm">
+        <span class="icon icon--md">{% include "icons/" + service.icon + ".svg" %}</span>
+      </div>
+      <h3 class="service-card__title">{{ service.title }}</h3>
+      <p class="service-card__desc">{{ service.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

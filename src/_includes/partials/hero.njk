@@ -1,0 +1,37 @@
+<section class="hero" id="hero" aria-labelledby="hero-headline">
+  <div class="hero__content">
+    <h1 class="hero__headline" id="hero-headline">{{ site.tagline }}</h1>
+    <p class="hero__subtext">{{ site.description }}</p>
+  </div>
+
+  <div class="bento-row">
+    {# Contact Tile #}
+    <div class="bento-tile bento-tile--contact">
+      <span class="bento-tile__label">Get in Touch</span>
+      <div class="bento-tile__contact-row">
+        <span class="icon icon--sm">{% include "icons/phone.svg" %}</span>
+        <a href="tel:{{ site.contact.phoneTel }}">{{ site.contact.phone }}</a>
+      </div>
+      <div class="bento-tile__contact-row">
+        <span class="icon icon--sm">{% include "icons/mail.svg" %}</span>
+        <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+      </div>
+    </div>
+
+    {# Home Based Therapy Tile #}
+    <div class="bento-tile bento-tile--home">
+      <span class="icon icon--xl bento-tile__icon">{% include "icons/house.svg" %}</span>
+      <span class="bento-tile__title">{{ site.location.type }}</span>
+      <p class="bento-tile__desc">{{ site.location.description }}</p>
+    </div>
+
+    {# CTA Tile #}
+    <div class="bento-tile bento-tile--cta">
+      <span class="bento-tile__title">Ready to start your recovery journey?</span>
+      <a href="{{ site.cta.href }}" class="btn-cta btn-cta--white">
+        Book Your Session
+        <span class="icon icon--sm">{% include "icons/arrow-right.svg" %}</span>
+      </a>
+    </div>
+  </div>
+</section>

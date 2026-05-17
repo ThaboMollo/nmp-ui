@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site.name }} — {{ site.tagline }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="theme-color" content="#0D2137">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{ site.name }} — {{ site.tagline }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}">
+  <meta property="og:locale" content="{{ site.locale }}">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.name }}">
+  <meta name="twitter:description" content="{{ site.description }}">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="{{ site.url }}">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preload" href="/assets/fonts/playfair-display-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-variable.ttf" as="font" type="font/ttf" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthBusiness",
+    "name": "{{ site.name }}",
+    "description": "{{ site.description }}",
+    "url": "{{ site.url }}",
+    "telephone": "{{ site.contact.phoneTel }}",
+    "email": "{{ site.contact.email }}",
+    "priceRange": "$$",
+    "areaServed": "{{ site.location.areaServed }}",
+    "serviceType": "Physiotherapy",
+    "employee": {
+      "@type": "Person",
+      "name": "{{ site.physiotherapist }}",
+      "jobTitle": "{{ site.title }}"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Physiotherapy Services",
+      "itemListElement": [
+        {% for service in services %}
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "{{ service.title }}",
+            "description": "{{ service.description }}"
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  {{ content | safe }}
+
+  <script>
+    // Mobile nav toggle — only JS on the entire page
+    const toggle = document.querySelector('[data-nav-toggle]');
+    const menu = document.querySelector('[data-nav-menu]');
+    if (toggle && menu) {
+      toggle.addEventListener('click', function() {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        menu.setAttribute('data-open', String(!expanded));
+      });
+    }
+  </script>
+</body>
+</html>

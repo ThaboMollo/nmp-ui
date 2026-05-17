@@ -1,0 +1,45 @@
+{
+  "name": "Ntsako Mzayiya Physiotherapy",
+  "physiotherapist": "Lindokuhle Mzayiya",
+  "title": "Physiotherapist",
+  "tagline": "Moving You Towards Better Health",
+  "description": "Professional care, personalised recovery, and better health — delivered to your home by Lindokuhle Mzayiya, Physiotherapist.",
+  "url": "https://ntsakophysio.co.za",
+  "locale": "en_ZA",
+  "contact": {
+    "phone": "072 881 3789",
+    "phoneTel": "+27728813789",
+    "email": "kuhlemzayiya@gmail.com"
+  },
+  "location": {
+    "type": "Home Based Therapy",
+    "description": "Professional physiotherapy delivered to the comfort of your home",
+    "areaServed": "South Africa"
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "About", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": {
+    "label": "Book a Session",
+    "href": "#contact"
+  },
+  "values": [
+    {
+      "icon": "house",
+      "title": "Convenient",
+      "description": "No travel, no waiting rooms. Professional physiotherapy delivered to your home on your schedule."
+    },
+    {
+      "icon": "heart-handshake",
+      "title": "Compassionate",
+      "description": "Every treatment plan is built with empathy, patience, and genuine care for your wellbeing and recovery journey."
+    },
+    {
+      "icon": "crosshair",
+      "title": "Focused on You",
+      "description": "One-on-one sessions designed entirely around your goals, your pace, and your path to recovery."
+    }
+  ]
+}

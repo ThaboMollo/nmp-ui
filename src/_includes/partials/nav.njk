@@ -1,0 +1,27 @@
+<header class="site-header" role="banner">
+  <a href="/" class="site-header__brand" aria-label="{{ site.name }} — Home">
+    {{ site.name }}
+  </a>
+
+  <button
+    class="nav-toggle"
+    data-nav-toggle
+    aria-expanded="false"
+    aria-controls="nav-menu"
+    aria-label="Toggle navigation"
+  >
+    <span class="nav-toggle__open">{% include "icons/menu.svg" %}</span>
+    <span class="nav-toggle__close">{% include "icons/x.svg" %}</span>
+  </button>
+
+  <div class="nav-menu" id="nav-menu" data-nav-menu data-open="false">
+    <nav aria-label="Main navigation">
+      <ul class="nav-menu__list">
+        {% for item in site.nav %}
+        <li><a href="{{ item.href }}" class="nav-menu__link">{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <a href="{{ site.cta.href }}" class="btn-cta btn-cta--full">{{ site.cta.label }}</a>
+  </div>
+</header>
